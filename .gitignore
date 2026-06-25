@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc 
+
+#C++
+*.o
+*.obj
+*.exe
+
+# Build folders
+build/
